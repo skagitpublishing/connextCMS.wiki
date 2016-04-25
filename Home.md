@@ -1,0 +1,16 @@
+Welcome to the ConnextCMS wiki!
+
+[ConnextCMS](http://connextcms.com) is a client-side extension of [KeystoneJS](https://github.com/keystonejs/keystone) which includes the following core features:
+* Local File and Image Hosting
+* Automatic Image Resizing
+* Email routing with Nodemailer
+* Debugging & Development in the Browser
+* JavaScript Homogeneity: JavaScript is the only programming language running the website.
+* Backbone.js and Require.js Frameworks
+
+## [Live Demo](http://107.170.244.232:3000/)
+
+# Digital Ocean Droplet Optimized
+The Live Demo can be cloned as a new Digital Ocean Droplet snapshot and transfered to your account. This avoids the tedious process of building the entire project from source. 
+
+## [Clone Your Own Copy](http://connextcms.com/page/clone-your-own)
