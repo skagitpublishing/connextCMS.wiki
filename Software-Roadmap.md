@@ -6,10 +6,10 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 
 ## v0.00.01 (Alpha)
 * Core functionality working. Features include:
-* * file upload
-* * image upload & resize
-** image and file deletion and updating
-** image and file TinyMCE plugin
+ * file upload
+ * image upload & resize
+ * image and file deletion and updating
+ * image and file TinyMCE plugin
 ** Posts & Categories
 ** Pages & Sections
 ** Automatic Navigation menu generated from Pages & Sections
