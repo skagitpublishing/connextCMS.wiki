@@ -1,0 +1,38 @@
+# Current State
+ConnextCMS is currently in 'Alpha' release. The code is still very buggy and is intended only for developers who are experienced with JavaScript programming. 
+
+# Feature Roadmap
+The tree below shows the planned features that will be developed in ConnextCMS. Versioning follows the dot notation pattern of 'Major Version'.'Beta Release'.'Alpha Release'
+
+## v0.00.01 (Alpha)
+* Core functionality working. Features include:
+** file upload
+** image upload & resize
+** image and file deletion and updating
+** image and file TinyMCE plugin
+** Posts & Categories
+** Pages & Sections
+** Automatic Navigation menu generated from Pages & Sections
+
+## v0.01.00 (Beta)
+* Intermittent issues with Bootstrap Modals fixed.
+* API calls for write or delete use OAuth credentials
+* Login goes directly to ConnextCMS rather than KeystoneJS
+* File and image deletion in ConnextCMS also deletes the file from the server rather than just the DB.
+* User Management in ConnextCMS
+* nodemailer integration
+* 'Author' GUIDs are replaced by names in the page and post views.
+* Finalize the Dashboard UI
+* Add checkbox to indicate weather or not Pages should be opened in a new tab in the Navigation Menu.
+
+## v1.00.00 (Major Release)
+* Mobile friendly back end.
+* Utilize Backbone router functionality and integrate browser back button/history in navigating around the ConnextCMS app.
+* Have Keystone report the IP address of GET and POST on the command line.
+* In-App documentation
+* Automated tests
+
+## Major release v2.0 and beyond:
+* Themes & Plugin Integration
+** Community input needed to make this the best design.
+
