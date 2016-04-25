@@ -10,9 +10,9 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
  * image upload & resize
  * image and file deletion and updating
  * image and file TinyMCE plugin
-** Posts & Categories
-** Pages & Sections
-** Automatic Navigation menu generated from Pages & Sections
+ * Posts & Categories
+ * Pages & Sections
+ * Automatic Navigation menu generated from Pages & Sections
 
 ## v0.01.00 (Beta)
 * Intermittent issues with Bootstrap Modals fixed.
@@ -34,5 +34,5 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 
 ## Major release v2.0 and beyond:
 * Themes & Plugin Integration
-** Community input needed to make this the best design.
+ * Community input needed to make this the best design.
 
