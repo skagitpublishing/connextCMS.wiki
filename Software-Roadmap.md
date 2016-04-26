@@ -1,10 +1,10 @@
 # Current State
-ConnextCMS is currently in 'Alpha' release. The code is still very buggy and is intended only for developers who are experienced with JavaScript programming. 
+ConnextCMS is currently in 'pre-Alpha' release. The code is still very buggy and is intended only for developers who are experienced with JavaScript programming. 
 
 # Feature Roadmap
-The tree below shows the planned features that will be developed in ConnextCMS. Versioning follows the dot notation pattern of 'Major Version'.'Beta Release'.'Alpha Release'
+The tree below shows the planned features that will be developed in ConnextCMS. Versioning follows the [semantic versioning](http://semver.org/) notation pattern of MAJOR.MINOR.PATCH.
 
-## v0.00.01 (Alpha)
+## v0.01.00 (Alpha)
 * Core functionality working. Features include:
  * file upload
  * image upload & resize
@@ -14,7 +14,7 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
  * Pages & Sections
  * Automatic Navigation menu generated from Pages & Sections
 
-## v0.01.00 (Beta)
+## v0.10.00 (Beta)
 * Intermittent issues with Bootstrap Modals fixed.
 * API calls for write or delete use OAuth credentials
 * Login goes directly to ConnextCMS rather than KeystoneJS
@@ -27,7 +27,7 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 
 ## v1.00.00 (Major Release)
 * Mobile friendly back end.
-* Utilize Backbone router functionality and integrate browser back button/history in navigating around the ConnextCMS app.
+* Utilize Backbone router functionality and integrate browser back button/history in navigating around the ConnextCMS back end.
 * Have Keystone report the IP address of GET and POST on the command line.
 * In-App documentation
 * Automated tests
@@ -35,4 +35,3 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 ## Major release v2.0 and beyond:
 * Themes & Plugin Integration
  * Community input needed to make this the best design.
-
