@@ -52,7 +52,3 @@ Because ConnextCMS is a **front end** [Backbone.js](http://backbonejs.org/) appl
     |  |  |  |  Not implemented yet. This is directory may be deleted.
 
 
-## How to Customize the Home Page
-* As shown in [this video](https://www.youtube.com/watch?v=zfti8mfH0x8), the primary file that controls the home page is `/myCMS/templates/views/index.hbs`. Although the the extension of this file is '.hbs' you can treat it like an HTML file. .hbs is the extension for a [Handlebars template](http://handlebarsjs.com/). 
-
-* There is also the `/myCMS/templates/views/layouts/default.hbs` that wraps all other .hbs files (including index.hbs). This file controls the main navigation bar and contains the JavaScript that generates the dynamic loading of Sections and Pages.
