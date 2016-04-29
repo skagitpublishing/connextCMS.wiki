@@ -11,11 +11,11 @@ ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https:/
 Before installing ConnextCMS, you will need an operational copy of KeystoneJS. You can follow the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/) or the instructions on the [KeystoneJS GitHub Page](https://github.com/keystonejs/keystone). 
 
 After you get KeystoneJS running successfully, installing ConnextCMS consists of the following steps. It's assumed that you are running on Ubuntu or similar *nix flavor of operating system:
-1. Clone this repository with the command `git clone https://github.com/skagitpublishing/ConnextCMS`
-2. Rename the directory with the KeystoneJS installation to `keystone4`
-3. Create a new directory called `myCMS`
-4. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`
-5. Change directory into `/myCMS/private/nodemailer-service/`
-6. Run `npm install` to install the nodemailer dependencies
-7. Start nodemailer in the background with `node app.js &`
-8. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
+ 1. Clone this repository with the command `git clone https://github.com/skagitpublishing/ConnextCMS`
+ 2. Rename the directory with the KeystoneJS installation to `keystone4`
+ 3. Create a new directory called `myCMS`
+ 4. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`
+ 5. Change directory into `/myCMS/private/nodemailer-service/`
+ 6. Run `npm install` to install the nodemailer dependencies
+ 7. Start nodemailer in the background with `node app.js &`
+ 8. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
