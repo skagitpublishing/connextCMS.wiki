@@ -1,6 +1,6 @@
 Welcome to the ConnextCMS wiki!
 
-[ConnextCMS](http://connextcms.com) is a client-side extension of [KeystoneJS](https://github.com/keystonejs/keystone) which includes the following core features:
+[ConnextCMS](http://connextcms.com) is a **native JavaScript**, **client-side** extension of [KeystoneJS](https://github.com/keystonejs/keystone) which includes the following core features:
 * Local File and Image Hosting
 * Automatic Image Resizing
 * Email routing with Nodemailer
