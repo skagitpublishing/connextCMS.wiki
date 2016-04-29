@@ -4,7 +4,7 @@ This page describes the two ways of installing ConnextCMS on your own server: 1)
 ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https://m.do.co/c/8f47a23b91ce). A fully operational server with both ConnextCMS and KeystoneJS installed has been prepared for those interested in trying out the software. You'll need to create a Digital Ocean account in order to receive a copy of the Droplet. By singing up with [this affiliate link](https://m.do.co/c/8f47a23b91ce), you will recieve a $10 credit to your account. The $5/month Droplet is more than capable of running a website.
 
 * [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
-* [Request a ConnextCMS Droplet Image(http://connextcms.com/page/clone-your-own)
+* [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
 
 
 ## Building From Source
