@@ -1,7 +1,9 @@
 There are a lot of JavaScript files in a lot of different locations that do a lot of different things. This page maps out the file structure that you'll need to know in order to customize ConnextCMS for you own use. You can also [watch this video](https://www.youtube.com/watch?v=zfti8mfH0x8) that shows how to customize the Content Management System.
 
+The explanations of the file structure below focuses on the `myCMS` directory which contains the files merged from the `keystone4` directory and `connextCMS` directory.
+
 ## KeystoneJS File Structure
-As per the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/), the KeystoneJS file structure is mapped out as follows:
+Below is a modified version of the file layout structure depicted in the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/):
 
     |--lib
     |  Custom libraries and other code
