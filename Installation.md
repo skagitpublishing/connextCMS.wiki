@@ -27,3 +27,36 @@ After you get KeystoneJS running successfully, installing ConnextCMS consists of
  7. Start nodemailer in the background with `node app.js &`
 
  8. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
+
+
+## Customizing Your Installation
+The instructions below provide tips for further customizing ConnextCMS to your needs. Not everyone will want to follow the steps below, but many will, depending on their needs.
+
+### How to Customize the Home Page
+* As shown in [this video](https://www.youtube.com/watch?v=zfti8mfH0x8), the primary file that controls the home page is `/myCMS/templates/views/index.hbs`. Although the the extension of this file is '.hbs' you can treat it like an HTML file. .hbs is the extension for a [Handlebars template](http://handlebarsjs.com/). 
+
+* There is also the `/myCMS/templates/views/layouts/default.hbs` that wraps all other .hbs files (including index.hbs). This file controls the main navigation bar and contains the JavaScript that generates the dynamic loading of Sections and Pages.
+
+### Run on Port 80
+Port 80 is the normal http port used to serve webpages. Calling http://ConnextCMS.com is the same thing as calling http://ConnextCMS.com:80. By default KeystoneJS runs on Port 3000. The program will require special permissions within the operating system in order to run on port 80. The instructions below assume you are running the software on a Digital Ocean Droplet running Ubuntu Linux OS.
+
+The instructions below are modified from this [Digital Ocean tutorial on using PM2](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps).
+
+ 1. First, ensure you have a user with sudo privileges. For the purposes of this example, we'll use the default 'demouser' that comes with the [ConnextCMS clone](http://connextcms.com/page/clone-your-own).
+
+ 2. Second, install PM2 with the following command `sudo npm install -g pm2`. PM2 will restart your application as a service when the server reboots or if your software crashes.
+
+ 3. Give node permission to run application on port 80 by running the following commands:
+    sudo apt-get install libcap2-bin
+    sudo setcap cap_net_bind_service=+ep /usr/bin/nodejs
+
+ 4. Now setup PM2 to run as a startup service by executing this command:
+    sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser 
+
+5. Start KeystoneJS with PM2:
+    cd ~/myCMS
+    pm2 start keystone.js
+
+6. Optionally, start the nodemailer service with `pm2 start private/nodemailer-service/app.js`
+
+7. Instruct PM2 to run these applications should the server reboot: `pm2 save`
