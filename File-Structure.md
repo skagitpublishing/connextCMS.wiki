@@ -38,7 +38,7 @@ Because ConnextCMS is a **front end** [Backbone.js](http://backbonejs.org/) appl
     |  |  |--cms_common.js
     |  |  |  The primary require.js file that is called when the templates/views/dashboard.hbs view is loaded
     |  |  |--lib
-    |  |  |  JavaScript library of files called by Require.js and used by ConnextCMS.
+    |  |  |  JavaScript libraries loaded by Require.js and used by ConnextCMS.
     |  |  |--app
     |  |  |  |--main_dashboard_app.js
     |  |  |  |  The main application file that gets loaded and executed first. All other files are loaded after this one.
