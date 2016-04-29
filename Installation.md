@@ -43,7 +43,7 @@ The instructions below provide tips for further customizing ConnextCMS to your n
 ### How to Customize the Home Page
 * As shown in [this video](https://www.youtube.com/watch?v=zfti8mfH0x8), the primary file that controls the home page is `/myCMS/templates/views/index.hbs`. Although the the extension of this file is '.hbs' you can treat it like an HTML file. .hbs is the extension for a [Handlebars template](http://handlebarsjs.com/). 
 
-* There is also the `/myCMS/templates/views/layouts/default.hbs` that wraps all other .hbs files (including index.hbs). This file controls the main navigation bar and contains the JavaScript that generates the dynamic loading of Sections and Pages.
+* There is also the `/myCMS/templates/views/layouts/default.hbs` that wraps all other .hbs files (including index.hbs). This file controls the front end navigation bar and contains the JavaScript that generates the dynamic loading of Sections and Pages in that navigation menu.
 
 ### Run on Port 80
 Port 80 is the normal http port used to serve webpages. Calling http://ConnextCMS.com is the same thing as calling http://ConnextCMS.com:80. By default KeystoneJS runs on Port 3000. The program will require special permissions within the operating system in order to run on port 80. The instructions below assume you are running the software on a Digital Ocean Droplet running Ubuntu Linux OS.
