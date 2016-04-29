@@ -48,14 +48,14 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
 
  3. Give node permission to run applications on port 80 by running the following commands:
   1. `sudo apt-get install libcap2-bin`
-     sudo setcap cap_net_bind_service=+ep /usr/bin/nodejs
+  2. `sudo setcap cap_net_bind_service=+ep /usr/bin/nodejs`
 
  4. Now setup PM2 to run as a startup service by executing this command:
-    sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser 
+  1. `sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser `
 
 5. Start KeystoneJS with PM2:
-    cd ~/myCMS
-    pm2 start keystone.js
+  1. `cd ~/myCMS`
+  2. `pm2 start keystone.js`
 
 6. Optionally, start the nodemailer service with `pm2 start private/nodemailer-service/app.js`
 
