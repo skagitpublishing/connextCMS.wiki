@@ -13,4 +13,5 @@ Welcome to the ConnextCMS wiki!
 # Digital Ocean Droplet Optimized
 The Live Demo can be cloned as a new Digital Ocean Droplet snapshot and transfered to your account. This avoids the tedious process of building the entire project from source. 
 
+## [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
 ## [Clone Your Own Copy](http://connextcms.com/page/clone-your-own)
