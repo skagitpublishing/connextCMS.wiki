@@ -7,6 +7,14 @@ ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https:/
 * [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
 
 
+## Installation Best Practice
+Weather you start your installation from a clone or build from source, it's best to keep your software installations and operational website software in separate directories. On the clone, you'll notice that KeystoneJS lives in its own directory `keystone4` and ConnextCMS lives in its own directory `connextCMS`. A third directory, `myCMS` is created by running the `./copy-keystone` and `./merge-connextcms-keystone` scripts in the `connextCMS` directory. These two scripts combine the two software projects.
+
+When creating and customizing your own site, it is best to mimic this setup by creating your own directory. For example, let's call this directory `website`. By copying the various files you need to modify from the `keystone4` and `connextCMS` directory and putting them in the `website` directory, you can keep the (now) three software projects separate. Copy and modify the `./merge-connextcms-keystone` script file to overwrite the files in the `myCMS` directory with your modified files stored in `website`. 
+
+By following this scheme, you'll be able to independently update the ConnextCMS and KeystoneJS software and easily merge those updates into your website. You can also create your own git repository in the `website` directory that only contains your modified code. No need to copy redundant code from ConnextCMS or KeystoneJS.
+
+
 ## Building From Source
 Before installing ConnextCMS, you will need an operational copy of KeystoneJS. You can follow the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/) or the instructions on the [KeystoneJS GitHub Page](https://github.com/keystonejs/keystone). 
 
