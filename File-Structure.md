@@ -3,12 +3,12 @@ There are a lot of JavaScript files in a lot of different locations that do a lo
 ## KeystoneJS File Structure
 As per the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/), the KeystoneJS file structure is mapped out as follows:
 
-`|--lib
-|  Custom libraries and other code
-|--models
-|  Your application's database models
-|--public
-|  Static files (css, js, images, etc.) that are publicly available
+`|--lib`
+`|  Custom libraries and other code`
+`|--models`
+`|  Your application's database models`
+`|--public`
+`|  Static files (css, js, images, etc.) that are publicly available`
 |--routes
 |  |--api
 |  |  Your application's api controllers
