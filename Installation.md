@@ -70,3 +70,6 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
  7. Optionally, start the nodemailer service with `pm2 start private/nodemailer-service/app.js`
 
  8. Instruct PM2 to run these applications should the server reboot: `pm2 save`
+
+
+### Setting Up Nodemailer
