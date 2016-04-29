@@ -61,7 +61,7 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
  4. Now setup PM2 to run as a startup service by executing this command:
   1. `sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser `
 
- 5. Modify `myCMS/keystone.js` and add the line `'port': 80` to the end of the `keystone.init()` to tell KeystoneJS to operate on port 80 instead of port 3000.
+ 5. Modify `myCMS/keystone.js` and add the line `'port': 80` to the end of `keystone.init()` to tell KeystoneJS to operate on port 80 instead of port 3000.
 
  6. Start KeystoneJS with PM2:
   1. `cd ~/myCMS`
