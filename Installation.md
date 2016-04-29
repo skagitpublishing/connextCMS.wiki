@@ -46,9 +46,9 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
 
  2. Second, install PM2 with the following command `sudo npm install -g pm2`. PM2 will restart your application as a service when the server reboots or if your software crashes.
 
- 3. Give node permission to run application on port 80 by running the following commands:
-    sudo apt-get install libcap2-bin
-    sudo setcap cap_net_bind_service=+ep /usr/bin/nodejs
+ 3. Give node permission to run applications on port 80 by running the following commands:
+     sudo apt-get install libcap2-bin
+     sudo setcap cap_net_bind_service=+ep /usr/bin/nodejs
 
  4. Now setup PM2 to run as a startup service by executing this command:
     sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser 
