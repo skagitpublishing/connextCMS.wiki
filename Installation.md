@@ -6,6 +6,16 @@ ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https:/
 * [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
 * [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
 
+1. Once your clone is up and running, you'll want to update these lines in the file `connextCMS/public/js/app/main_dashboard_app.js` to reflect the IP address of your droplet and the port you'd like to run the application on:
+
+ 1. `global.serverIp = "107.170.244.232";`
+ 2. `global.serverPort = "3000";`
+
+2. Change directory into the `connextCMS` directory. Update the repository, then execute the two scripts with these commands:
+
+ 1. `git pull`
+ 2. `./copy-keystone`
+ 3. `./merge-connextcms-keystone`
 
 ## Installation Best Practice
 Weather you start your installation from a clone or build from source, it's best to keep your software installations and operational website software in separate directories. On the clone, you'll notice that KeystoneJS lives in its own directory `keystone4` and ConnextCMS lives in its own directory `connextCMS`. A third directory, `myCMS` is created by running the `./copy-keystone` and `./merge-connextcms-keystone` scripts in the `connextCMS` directory. These two scripts combine the two software projects.
@@ -26,15 +36,19 @@ After you get KeystoneJS running successfully, installing ConnextCMS consists of
 
  3. Create a new directory called `myCMS`
 
- 4. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`
+ 4. Update these lines in the file `connextCMS/public/js/app/main_dashboard_app.js` to reflect the IP address of your droplet and the port you'd like to run the application on:
+  1. `global.serverIp = "107.170.244.232";`
+  2. `global.serverPort = "3000";`
 
- 5. Change directory into `/myCMS/private/nodemailer-service/`
+ 5. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`
 
- 6. Run `npm install` to install the nodemailer dependencies
+ 6. Change directory into `/myCMS/private/nodemailer-service/`
 
- 7. Start nodemailer in the background with `node app.js &`
+ 7. Run `npm install` to install the nodemailer dependencies
 
- 8. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
+ 8. Start nodemailer in the background with `node app.js &`
+
+ 9. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
 
 
 ## Customizing Your Installation
