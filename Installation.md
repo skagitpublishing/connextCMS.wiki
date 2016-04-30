@@ -6,16 +6,17 @@ ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https:/
 * [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
 * [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
 
-1. Once your clone is up and running, you'll want to update these lines in the file `connextCMS/public/js/app/main_dashboard_app.js` to reflect the IP address of your droplet and the port you'd like to run the application on:
+1. Change directory into the `connextCMS` directory and update the repository by executing `git pull`.
+
+2. Once your clone is up and running, you'll want to update these lines in the file `connextCMS/public/js/app/main_dashboard_app.js` to reflect the IP address of your droplet and the port you'd like to run the application on:
 
  1. `global.serverIp = "107.170.244.232";`
  2. `global.serverPort = "3000";`
 
-2. Change directory into the `connextCMS` directory. Update the repository, then execute the two scripts with these commands:
+3. Change directory into the `connextCMS` directory. Update the repository, then execute the two scripts with these commands:
 
- 1. `git pull`
- 2. `./copy-keystone`
- 3. `./merge-connextcms-keystone`
+ 1. `./copy-keystone`
+ 2. `./merge-connextcms-keystone`
 
 ## Installation Best Practice
 Weather you start your installation from a clone or build from source, it's best to keep your software installations and operational website software in separate directories. On the clone, you'll notice that KeystoneJS lives in its own directory `keystone4` and ConnextCMS lives in its own directory `connextCMS`. A third directory, `myCMS` is created by running the `./copy-keystone` and `./merge-connextcms-keystone` scripts in the `connextCMS` directory. These two scripts combine the two software projects.
