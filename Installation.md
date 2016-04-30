@@ -74,6 +74,7 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
 
 ### Setting Up Nodemailer
 [Nodemailer](https://nodemailer.com/) is a node.js library that creates a set of commands to interface with a mail server.  The version that comes in the `connextCMS/private/nodemailer-service` directory has been wrapped into an Express.js application to run as a web service on port 3001. By default the service is set up to work with Gmail. All that is required is to open the `/connextCMS/private/nodemailer-service/app.js` file and edit the following lines at the top of the file:
+
     var gmail_from = 'no.reply.mymailer@gmail.com';
     var gmail_username = 'no.reply.mymailer@gmail.com';
     var gmail_password = 'xxxxxxxx';
