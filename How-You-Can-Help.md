@@ -1,0 +1,7 @@
+This project is actively looking for developers to find and fix bugs, add and suggest new features, and generally make the software better and more reliable for everyone. Here are some of the ways you can help:
+
+* Be sure to check out the list of [Bugs and Features](https://github.com/skagitpublishing/ConnextCMS/issues) on the Issues Page. If you'd like to tackle one of these, [Fork the repository](https://github.com/skagitpublishing/ConnextCMS/wiki#fork-destination-box), make your changes, then submit a [Pull Request](https://github.com/skagitpublishing/ConnextCMS/pulls) to petition implementing your changes into the repository.
+
+* [The mailing list](https://groups.google.com/forum/#!forum/connextcms) is the place to go to help newbies and talk about the direction the software is taking. Be sure to add your voice to the discussion! Also, be sure to review the [Software Roadmap](https://github.com/skagitpublishing/ConnextCMS/wiki/Software-Roadmap).
+
+* Want to really step up and play an active role in this software project? We are looking for people who can take on a leadership role and oversee specific areas of the software like documentation, pull request reviews, the TinyMCE plugins, KeystoneJS customization, and many others. [Contact the project administrator](https://github.com/christroutner) if you are interested.
