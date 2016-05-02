@@ -5,7 +5,7 @@ ConnextCMS is currently in 'pre-Alpha' release. The code is still very buggy and
 The tree below shows the planned features that will be developed in ConnextCMS. Versioning follows the [semantic versioning](http://semver.org/) notation pattern of MAJOR.MINOR.PATCH.
 
 ## v0.01.00 (Alpha)
-* Core functionality working. Features include:
+* Core functionality working. All bugs around core functionality fixed. Features include:
  * file upload
  * image upload & resize
  * image and file deletion and updating
@@ -15,8 +15,8 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
  * Automatic Navigation menu generated from Pages & Sections
 
 ## v0.10.00 (Beta)
-* Intermittent issues with Bootstrap Modals fixed.
-* API calls for write or delete use OAuth credentials
+* Intermittent issues with Bootstrap Modals fixed. (See Issues [#12](https://github.com/skagitpublishing/ConnextCMS/issues/12), [#6](https://github.com/skagitpublishing/ConnextCMS/issues/6), [#1](https://github.com/skagitpublishing/ConnextCMS/issues/1)) 
+* API calls for write or delete use OAuth credentials (See Issue [#5](https://github.com/skagitpublishing/ConnextCMS/issues/5))
 * Login goes directly to ConnextCMS rather than KeystoneJS
 * File and image deletion in ConnextCMS also deletes the file from the server rather than just the DB.
 * User Management in ConnextCMS
