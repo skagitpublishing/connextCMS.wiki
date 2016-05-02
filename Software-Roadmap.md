@@ -6,18 +6,19 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 
 ## v0.01.00 (Alpha)
 * Core functionality working. All bugs around core functionality fixed. Features include:
- * file upload
- * image upload & resize
- * image and file deletion and updating
+ * file upload (See Issue [#7](https://github.com/skagitpublishing/ConnextCMS/issues/7))
+ * image upload & resize (See Issue [#10](https://github.com/skagitpublishing/ConnextCMS/issues/10))
+ * image and file deletion and updating (See Issues [#3](https://github.com/skagitpublishing/ConnextCMS/issues/3), [#4](https://github.com/skagitpublishing/ConnextCMS/issues/4))
  * image and file TinyMCE plugin
- * Posts & Categories
- * Pages & Sections
+ * Posts & Categories (See Issues [#2](https://github.com/skagitpublishing/ConnextCMS/issues/2), [#9](https://github.com/skagitpublishing/ConnextCMS/issues/9))
+ * Pages & Sections (See Issues [#8](https://github.com/skagitpublishing/ConnextCMS/issues/8), [#16](https://github.com/skagitpublishing/ConnextCMS/issues/16))
  * Automatic Navigation menu generated from Pages & Sections
+ * General usability (See Issues [#11](https://github.com/skagitpublishing/ConnextCMS/issues/11), [#13](https://github.com/skagitpublishing/ConnextCMS/issues/13))
 
 ## v0.10.00 (Beta)
 * Intermittent issues with Bootstrap Modals fixed. (See Issues [#12](https://github.com/skagitpublishing/ConnextCMS/issues/12), [#6](https://github.com/skagitpublishing/ConnextCMS/issues/6), [#1](https://github.com/skagitpublishing/ConnextCMS/issues/1)) 
 * API calls for write or delete use OAuth credentials (See Issue [#5](https://github.com/skagitpublishing/ConnextCMS/issues/5))
-* Login goes directly to ConnextCMS rather than KeystoneJS
+* Login goes directly to ConnextCMS rather than KeystoneJS (See Issue [#14](https://github.com/skagitpublishing/ConnextCMS/issues/14))
 * File and image deletion in ConnextCMS also deletes the file from the server rather than just the DB.
 * User Management in ConnextCMS
 * nodemailer integration
