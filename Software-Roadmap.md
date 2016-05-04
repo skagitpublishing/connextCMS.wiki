@@ -13,7 +13,7 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
  * Posts & Categories (See Issues [#2](https://github.com/skagitpublishing/ConnextCMS/issues/2), [#9](https://github.com/skagitpublishing/ConnextCMS/issues/9))
  * Pages & Sections (See Issues [#8](https://github.com/skagitpublishing/ConnextCMS/issues/8), [#16](https://github.com/skagitpublishing/ConnextCMS/issues/16))
  * Automatic Navigation menu generated from Pages & Sections
- * General usability (See Issues [#11](https://github.com/skagitpublishing/ConnextCMS/issues/11), [#13](https://github.com/skagitpublishing/ConnextCMS/issues/13))
+ * General usability (See Issues [#11](https://github.com/skagitpublishing/ConnextCMS/issues/11))
 
 ## v0.10.00 (Beta)
 * Intermittent issues with Bootstrap Modals fixed. (See Issues [#12](https://github.com/skagitpublishing/ConnextCMS/issues/12), [#6](https://github.com/skagitpublishing/ConnextCMS/issues/6), [#1](https://github.com/skagitpublishing/ConnextCMS/issues/1)) 
