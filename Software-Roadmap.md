@@ -7,7 +7,7 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
 ## v0.01.00 (Alpha)
 * Core functionality working. All bugs around core functionality fixed. Features include:
  * file upload (See Issue [#7](https://github.com/skagitpublishing/ConnextCMS/issues/7))
- * image upload & resize
+ * image upload & resize (See Issues: [#17](https://github.com/skagitpublishing/ConnextCMS/issues/17))
  * image and file deletion and updating (See Issues: [#4](https://github.com/skagitpublishing/ConnextCMS/issues/4))
  * image and file TinyMCE plugin
  * Posts & Categories (See Issues [#2](https://github.com/skagitpublishing/ConnextCMS/issues/2), [#9](https://github.com/skagitpublishing/ConnextCMS/issues/9))
