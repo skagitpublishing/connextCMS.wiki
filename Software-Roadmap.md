@@ -16,7 +16,7 @@ The tree below shows the planned features that will be developed in ConnextCMS. 
  * General usability (See Issues [#11](https://github.com/skagitpublishing/ConnextCMS/issues/11))
 
 ## v0.10.00 (Beta)
-* Intermittent issues with Bootstrap Modals fixed. (See Issues [#12](https://github.com/skagitpublishing/ConnextCMS/issues/12), [#6](https://github.com/skagitpublishing/ConnextCMS/issues/6), [#1](https://github.com/skagitpublishing/ConnextCMS/issues/1)) 
+* Intermittent issues with Bootstrap Modals fixed. (See Issues [#12](https://github.com/skagitpublishing/ConnextCMS/issues/12), [#6](https://github.com/skagitpublishing/ConnextCMS/issues/6)) 
 * API calls for write or delete use OAuth credentials (See Issue [#5](https://github.com/skagitpublishing/ConnextCMS/issues/5))
 * Login goes directly to ConnextCMS rather than KeystoneJS (See Issue [#14](https://github.com/skagitpublishing/ConnextCMS/issues/14))
 * File and image deletion in ConnextCMS also deletes the file from the server rather than just the DB.
