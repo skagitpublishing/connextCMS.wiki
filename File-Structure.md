@@ -2,6 +2,30 @@ There are a lot of JavaScript files in a lot of different locations that do a lo
 
 The explanations of the file structure below focuses on the `myCMS` directory which contains the files merged from the `keystone4` directory and `connextCMS` directory.
 
+## Droplet File Structure
+Weather you [clone the Demo Droplet](https://github.com/skagitpublishing/ConnextCMS/wiki/Installation#cloning-the-live-demo) or [build from source](https://github.com/skagitpublishing/ConnextCMS/wiki/Installation#building-from-source), it is recommended that you follow the same file structure scheme used on the Demo Droplet and described in [this video](https://youtu.be/IrDbdV-t9og). This allows the individual software projects that make up a functional website to each co-exist on their own and be easily combined to make a functional, custom web site or web app.
+
+    |--keystone4
+    |  This is where the KeystoneJS files live.
+    |  |--node_modules/keystone/
+    |  |  Executing `git pull` and `npm install` will update KeystoneJS with the latest code form their 'master' branch.
+    |--connextCMS
+    |  This is a local copy of the ConnextCMS repo. Execute 'git pull' to get the latest code from the repo.
+    |  |--copy-keystone
+    |  |  This script file will delete the myCMS directory, then replace it with a copy of the keystone4 directory
+    |  |--merge-connextcms-keystone
+    |  |  This script file will overwrite the KeystoneJS files in the myCMS directory with files from the ConnextCMS repo, resulting in a working copy of ConnextCMS.
+    |--myCMS
+    |  This directory contains the working code.
+    |  |--keystone.js
+    |  |  This is the file you execute to get ConnextCMS up and running with the command `node keystone.js`
+
+Instead of changing the files in the `keystone4` or the `connextCMS` directory directly, the script files in the `connextCMS` directory combine the files into the `myCMS` directory. You then run the ConnextCMS software by executing the command `node keystone.js` in the `myCMS` directory. 
+
+When creating and customizing code for your own website, it is recommended to create a new directory for your own code. You can then create a script file similar to the `merge-connextcms-keystone` script in the `connextCMS` directory to merge your code into the `myCMS` directory. That way all three code repositories (KeystoneJS, ConnextCMS, and your code) can co-exist and are easy to update by executing `git pull` in their respective directories. 
+
+In this scenario, the order of operation (which scripts get run in which order) matters.
+
 ## KeystoneJS File Structure
 Below is a modified version of the file layout structure depicted in the [KeystoneJS Getting Started Guide](http://keystonejs.com/docs/getting-started/):
 
