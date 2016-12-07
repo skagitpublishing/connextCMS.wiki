@@ -33,7 +33,7 @@ When you first log into KeystoneJS on your cloned copy of ConnextCMS using the d
 
 After the ConnextCMS dashboard comes up, open a developer console in your web browser. Query the `userdata` variable and get the `_id` property. Here is a screenshot illustrating how to pull up a developer console in Chrome and look up this data.
 
-![Superuser configuration](https://github.com/skagitpublishing/ConnextCMS/wiki/Installation)
+![Superuser config](https://github.com/skagitpublishing/ConnextCMS/blob/unstable/public/images/superuser-config-screenshot.jpg)
 
 Put the GUID assigned to this _id in the file keystone.js. Near the bottom you'll see the code `keystone.set('superusers' [])`. Insert your hash inside that array so that is looks similar to this: `keystone.set('superusers' [58472dda8783bc56570f090f]);`
 
