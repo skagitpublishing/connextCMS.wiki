@@ -1,4 +1,7 @@
-This page describes the two ways of installing ConnextCMS on your own server: 1) Cloning the Demo Droplet or 2) Building from source.
+This page describes the two ways of installing ConnextCMS on your own server: 
+
+1. Cloning the Demo Droplet or 
+2. Building from source.
 
 ## Cloning the Live Demo
 ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https://m.do.co/c/8f47a23b91ce). A fully operational server with both ConnextCMS and KeystoneJS installed has been prepared for those interested in trying out the software. You'll need to create a Digital Ocean account in order to receive a copy of the Droplet. By singing up with [this affiliate link](https://m.do.co/c/8f47a23b91ce), you will recieve a $10 credit to your account. The $5/month Droplet is more than capable of running a website.
@@ -24,6 +27,17 @@ Weather you start your installation from a clone or build from source, it's best
 When creating and customizing your own site, it is best to mimic this setup by creating your own directory. For example, let's call this directory `website`. By copying the various files you need to modify from the `keystone4` and `connextCMS` directory and putting them in the `website` directory, you can keep the (now) three software projects separate. Copy and modify the `./merge-connextcms-keystone` script file to overwrite the files in the `myCMS` directory with your modified files stored in `website`. 
 
 By following this scheme, you'll be able to independently update the ConnextCMS and KeystoneJS software and easily merge those updates into your website. You can also create your own git repository in the `website` directory that only contains your modified code. No need to copy redundant code from ConnextCMS or KeystoneJS.
+
+## Configuring the Superuser Account
+When you first log into KeystoneJS on your cloned copy of ConnextCMS using the default user@keystonejs.com/admin login, the system won't be able to identify you yet as a superuser. By default that account only has 'admin' permissions and the system will send you to the ConnextCMS dashboard. 
+
+After the ConnextCMS dashboard comes up, open a developer console in your web browser. Query the `userdata` variable and get the `_id` property. Here is a screenshot illustrating how to pull up a developer console in Chrome and look up this data.
+
+![Screenshot configuring superuser accounts](http://skagitpublishing.com/images/superuser-screenshot.jpg)
+
+Put the GUID assigned to this _id in the file keystone.js. Near the bottom you'll see the code `keystone.set('superusers' [])`. Insert your hash inside that array so that is looks similar to this: `keystone.set('superusers' [58472dda8783bc56570f090f]);`
+
+You can now restart the keystone.js program and the system will identify the `user@keystonejs.com/admin` login as a superuser. Once the system knows the GUID, you can change the name, login, and password and the system will still identify that user account as a superuser. A link in the left menu will appear labeled 'Keystone Admin UI', allowing you to go to the KeystoneJS Admin UI.
 
 
 ## Building From Source
@@ -95,3 +109,5 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
     var gmail_password = 'xxxxxxxx';
 
 You will need to add you the username and password for the gmail account to that file, and you will also need to enable 'Less Secure' apps in the Google account. More details can be found in Nodemailer's [Using Gmail](https://nodemailer.com/using-gmail/) guide.
+
+
