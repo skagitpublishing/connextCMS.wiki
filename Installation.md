@@ -6,17 +6,13 @@ This page describes the two ways of installing ConnextCMS on your own server:
 ## Cloning the Live Demo
 ConnextCMS has been developed for operation on a [Digital Ocean Droplet](https://m.do.co/c/8f47a23b91ce). A fully operational server with both ConnextCMS and KeystoneJS installed has been prepared for those interested in trying out the software. You'll need to create a Digital Ocean account in order to receive a copy of the Droplet. By singing up with [this affiliate link](https://m.do.co/c/8f47a23b91ce), you will recieve a $10 credit to your account. The $5/month Droplet is more than capable of running a website.
 
-* [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
-* [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
+1. [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
 
-1. Change directory into the `connextCMS` directory and update the repository by executing `git pull`.
+2. [Request a ConnextCMS Droplet Image](http://connextcms.com/page/clone-your-own)
 
-2. Once your clone is up and running, you'll want to update these lines in the file `connextCMS/public/js/app/main_dashboard_app.js` to reflect the IP address of your droplet and the port you'd like to run the application on:
+3. Change directory into the `connextCMS` directory and update the repository by executing `git pull`.
 
- 1. `global.serverIp = "107.170.244.232";`
- 2. `global.serverPort = "3000";`
-
-3. Change directory into the `connextCMS` directory. Update the repository, then execute the two scripts with these commands:
+4. Execute the two scripts with these commands:
 
  1. `./copy-keystone`
  2. `./merge-connextcms-keystone`
@@ -29,9 +25,11 @@ When creating and customizing your own site, it is best to mimic this setup by c
 By following this scheme, you'll be able to independently update the ConnextCMS and KeystoneJS software and easily merge those updates into your website. You can also create your own git repository in the `website` directory that only contains your modified code. No need to copy redundant code from ConnextCMS or KeystoneJS.
 
 ## Configuring the Superuser Account
-When you first log into KeystoneJS on your cloned copy of ConnextCMS using the default user@keystonejs.com/admin login, the system won't be able to identify you yet as a superuser. By default that account only has 'admin' permissions and the system will send you to the ConnextCMS dashboard. 
+ConnextCMS and KeystoneJS now have different schemes for setting up admins. KeystoneJS uses an `isAdmin` field in the user model. ConnextCMS assigns *SuperUser* and *Admin* roles by copying the GUID associated with a user account into the `keystone.js` file.
 
-After the ConnextCMS dashboard comes up, open a developer console in your web browser. Query the `userdata` variable and get the `_id` property. Here is a screenshot illustrating how to pull up a developer console in Chrome and look up this data.
+When you first log into KeystoneJS on your cloned copy of ConnextCMS using the default user@keystonejs.com/admin login, ConnextCMS won't be able to identify you yet as a superuser. By default that account only has 'admin' permissions and the system will send you to the ConnextCMS dashboard. 
+
+After the ConnextCMS dashboard comes up, open a developer console in your web browser. Query the `userdata` variable and get the `_id` property. [Here is a screenshot](http://christroutner.com/images/superuser-config-screenshot.jpg) illustrating how to pull up a developer console in Chrome and look up this data.
 
 ![Superuser config](https://github.com/skagitpublishing/ConnextCMS/blob/unstable/public/images/superuser-config-screenshot.jpg)
 
