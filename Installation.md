@@ -25,7 +25,7 @@ When creating and customizing your own site, it is best to mimic this setup by c
 By following this scheme, you'll be able to independently update the ConnextCMS and KeystoneJS software and easily merge those updates into your website. You can also create your own git repository in the `website` directory that only contains your modified code. No need to copy redundant code from ConnextCMS or KeystoneJS.
 
 ## Configuring the Superuser Account
-ConnextCMS and KeystoneJS now have different schemes for setting up admins. KeystoneJS uses an `isAdmin` field in the user model. ConnextCMS assigns *SuperUser* and *Admin* roles by copying the GUID associated with a user account into the `keystone.js` file.
+ConnextCMS and KeystoneJS now have different schemes for setting up admins. KeystoneJS uses an `isAdmin` field in the user model. ConnextCMS assigns *SuperUser* and *Admin* roles by copying the [GUID](https://en.wikipedia.org/wiki/Globally_unique_identifier) associated with a user account into the `keystone.js` file.
 
 When you first log into KeystoneJS on your cloned copy of ConnextCMS using the default user@keystonejs.com/admin login, ConnextCMS won't be able to identify you yet as a superuser. By default that account only has 'admin' permissions and the system will send you to the ConnextCMS dashboard. 
 
@@ -33,9 +33,9 @@ After the ConnextCMS dashboard comes up, open a developer console in your web br
 
 ![Superuser config](https://github.com/skagitpublishing/ConnextCMS/blob/unstable/public/images/superuser-config-screenshot.jpg)
 
-Put the GUID assigned to this _id in the file `keystone.js`. Near the bottom you'll see the code `keystone.set('superusers' [])`. Insert your hash inside that array so that is looks similar to this: `keystone.set('superusers' [58472dda8783bc56570f090f]);`
+Put the [GUID](https://en.wikipedia.org/wiki/Globally_unique_identifier) assigned to this _id in the file `keystone.js`. Near the bottom you'll see the code `keystone.set('superusers' [])`. Insert your hash inside that array so that is looks similar to this: `keystone.set('superusers' [58472dda8783bc56570f090f]);`
 
-You can now restart the keystone.js program and the system will identify the `user@keystonejs.com/admin` login as a superuser. Once the system knows the GUID, you can change the name, login, and password and the system will still identify that user account as a superuser. A link in the left menu will appear labeled 'Keystone Admin UI', allowing you to go to the KeystoneJS Admin UI from the ConnextCMS dashboard.
+You can now restart the keystone.js program and the system will identify the `user@keystonejs.com/admin` login as a superuser. Once the system knows the GUID, you can change the name, login, and password and the system will still identify that user account as a superuser. A link in the left menu will appear labeled *Keystone Admin UI*, allowing you to go to the KeystoneJS Admin UI from the ConnextCMS dashboard.
 
 
 ## Building From Source
@@ -47,23 +47,23 @@ After you get KeystoneJS running successfully, installing ConnextCMS consists of
 
  2. Rename the directory with the KeystoneJS installation to `keystone4`
 
- 3. Create a new directory called `myCMS`
+ 3. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`. This will create a new directory called `myCMS` that contains the combined code of KeystoneJS and ConnextCMS.
 
- 4. Execute the two script files in the ConnextCMS directory with the commands `./copy-keystone` and then `./merge-connextcms-keystone`
-
- 5. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
+ 4. Change directory to `/myCMS` and start KeystoneJS with `node keystone.js &`
 
 
 ## Customizing Your Installation
 The instructions below provide tips for further customizing ConnextCMS to your needs. Not everyone will want to follow the steps below, but many will, depending on their needs.
 
 ### How to Customize the Home Page
-* As shown in [this video](https://www.youtube.com/watch?v=zfti8mfH0x8), the primary file that controls the home page is `/myCMS/templates/views/index.hbs`. Although the the extension of this file is '.hbs' you can treat it like an HTML file. .hbs is the extension for a [Handlebars template](http://handlebarsjs.com/). 
+* As shown in [this video](https://www.youtube.com/watch?v=zfti8mfH0x8), the primary file that controls the home page is `/connextCMS/templates/views/index.hbs`. Although the the extension of this file is '.hbs' you can treat it like an HTML file. .hbs is the extension for a [Handlebars template](http://handlebarsjs.com/). 
 
-* There is also the `/myCMS/templates/views/layouts/default.hbs` that wraps all other .hbs files (including index.hbs). This file controls the front end navigation bar and contains the JavaScript that generates the dynamic loading of Sections and Pages in that navigation menu.
+* There is also the `/connextCMS/templates/views/layouts/default.hbs` that contains the header and footer, and it wraps all other .hbs files (including index.hbs). This file controls the front end navigation bar and contains calls the JavaScript file `/connextCMS/publi/js/navMenu.js` which generates the dynamic loading of Sections and Pages in that navigation menu.
 
 ### Run on Port 80
-Port 80 is the normal http port used to serve webpages. Calling http://ConnextCMS.com is the same thing as calling http://ConnextCMS.com:80. By default KeystoneJS runs on Port 3000. The program will require special permissions within the operating system in order to run on port 80. The instructions below assume you are running the software on a Digital Ocean Droplet running Ubuntu Linux OS.
+Port 80 is the normal http port used to serve webpages. Calling http://ConnextCMS.com is the same thing as calling http://ConnextCMS.com:80. If you [clone the demo droplet](http://connextcms.com/page/clone-your-own), your installation will already be configured to use Port 80. If you build from source, you'll need to follow these instructions. 
+
+By default KeystoneJS runs on Port 3000. The program will require special permissions within the operating system in order to run on port 80. The instructions below assume you are running the software on a Digital Ocean Droplet running Ubuntu Linux OS.
 
 The instructions below are modified from this [Digital Ocean tutorial on using PM2](https://www.digitalocean.com/community/tutorials/how-to-use-pm2-to-setup-a-node-js-production-environment-on-an-ubuntu-vps).
 
@@ -78,15 +78,15 @@ The instructions below are modified from this [Digital Ocean tutorial on using P
  4. Now setup PM2 to run as a startup service by executing this command:
   1. `sudo env PATH=$PATH:/usr/bin pm2 startup -u demouser `
 
- 5. Modify `myCMS/keystone.js` and add the line `'port': 80` to the end of `keystone.init()` to tell KeystoneJS to operate on port 80 instead of port 3000.
+ 5. Modify `connextCMS/keystone-files/keystone.js` and add the line `'port': 80` to the end of `keystone.init()` to tell KeystoneJS to operate on port 80 instead of port 3000.
 
  6. Start KeystoneJS with PM2:
-  1. `cd ~/myCMS`
-  2. `pm2 start keystone.js`
+  1. `cd ~/connextCMS`
+  2. `./merge-connextcms-keystone`
+  3. `cd ~/myCMS`
+  4. `pm2 start keystone.js`
 
- 7. Optionally, start the nodemailer service with `pm2 start private/nodemailer-service/app.js`
-
- 8. Instruct PM2 to run these applications should the server reboot: `pm2 save`
+ 7. Instruct PM2 to run these applications should the server reboot: `pm2 save`
 
 
 ### Setting Up Nodemailer
