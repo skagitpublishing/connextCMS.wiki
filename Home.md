@@ -8,10 +8,10 @@ Welcome to the ConnextCMS wiki!
 * JavaScript Homogeneity: JavaScript is the only programming language running the website.
 * Backbone.js and Require.js Frameworks
 
-## [Live Demo](http://107.170.244.232:3000/)
+## [Live Demo](http://demo.connextcms.com/)
 
 # Digital Ocean Droplet Optimized
-The Live Demo can be cloned as a new Digital Ocean Droplet snapshot and transfered to your account. This avoids the tedious process of building the entire project from source. 
+The Live Demo can be cloned as a new Digital Ocean Droplet snapshot and transferred to your account. This avoids the tedious process of building the entire project from source. 
 
-## [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce)
+## [Create a Digital Ocean Account](https://m.do.co/c/8f47a23b91ce) with a free $10 credit.
 ## [Clone Your Own Copy](http://connextcms.com/page/clone-your-own)
